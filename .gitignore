@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.log
+.runtime/
+pertemuan13/dataset/
+dataset/

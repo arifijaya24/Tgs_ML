@@ -1,0 +1,47 @@
+[
+  {
+    "pertemuan": 1,
+    "notebook": "pertemuan1\\latihan1MachineLearning.ipynb",
+    "status": "OK",
+    "code_cells": 6,
+    "outputs": 7,
+    "embedded_png": 0,
+    "seconds": 10.54
+  },
+  {
+    "pertemuan": 2,
+    "notebook": "pertemuan2\\latihan2MachineLearning.ipynb",
+    "status": "OK",
+    "code_cells": 7,
+    "outputs": 9,
+    "embedded_png": 1,
+    "seconds": 21.16
+  },
+  {
+    "pertemuan": 3,
+    "notebook": "pertemuan3\\latihan3MachineLearning.ipynb",
+    "status": "OK",
+    "code_cells": 11,
+    "outputs": 17,
+    "embedded_png": 3,
+    "seconds": 9.58
+  },
+  {
+    "pertemuan": 4,
+    "notebook": "pertemuan4\\latihan4MachineLearning.ipynb",
+    "status": "OK",
+    "code_cells": 6,
+    "outputs": 6,
+    "embedded_png": 0,
+    "seconds": 7.53
+  },
+  {
+    "pertemuan": 5,
+    "notebook": "pertemuan5\\latihan5MachineLearning.ipynb",
+    "status": "OK",
+    "code_cells": 7,
+    "outputs": 6,
+    "embedded_png": 2,
+    "seconds": 11.37
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "base_currency": "EUR",
+  "display_currency": "IDR",
+  "idr_per_eur": 19928.78,
+  "reference_date": "2026-12-08",
+  "reference_date_label": "8 Desember 2026",
+  "method": "Titik tengah kurs jual dan beli EUR Bank Indonesia, dibulatkan dua desimal",
+  "sell_idr_per_eur": 20029.34,
+  "buy_idr_per_eur": 19828.21,
+  "source": "https://www.bi.go.id/en/statistik/informasi-kurs/transaksi-bi/transaksi-bi/Default.aspx"
+}

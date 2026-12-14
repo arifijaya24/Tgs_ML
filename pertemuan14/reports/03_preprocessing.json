@@ -1,0 +1,18 @@
+{
+  "raw_rows": 1303,
+  "removed_duplicate_specs_and_price": 29,
+  "n_train": 1020,
+  "n_test": 254,
+  "seed": 42,
+  "split": "GroupShuffleSplit 80:20 berdasarkan profil hasil parsing; proporsi baris dapat sedikit berbeda",
+  "cv": "GroupKFold 5-fold pada training; profil identik selalu dalam kelompok sama",
+  "excluded": [
+    "laptop_ID",
+    "Product",
+    "Price_euros"
+  ],
+  "imputation": "median numerik, most_frequent kategori; fit dalam fold",
+  "encoding": "OneHotEncoder handle_unknown=ignore; fit dalam fold",
+  "scaling": "StandardScaler fitur numerik khusus SVR; target distandarkan dalam wrapper semua model",
+  "outliers": "Harga ekstrem dipertahankan karena laptop premium dapat valid"
+}

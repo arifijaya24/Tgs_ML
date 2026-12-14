@@ -1,0 +1,10 @@
+fitur,rumus,alasan
+RamGB,hapus suffix GB,RAM numerik
+WeightKg,hapus suffix kg,berat numerik
+CPU_GHz,ekstrak angka GHz dari Cpu,frekuensi CPU
+CPUFamily,hapus suffix frekuensi dari Cpu,model CPU
+ResolutionX/ResolutionY,ekstrak lebar x tinggi,resolusi layar
+PPI,sqrt(ResolutionX^2 + ResolutionY^2) / Inches,kerapatan piksel
+Touchscreen/IPS,indikator kata Touchscreen/IPS,teknologi layar
+SSD_GB/HDD_GB/Flash_GB/Hybrid_GB,jumlah kapasitas per jenis; 1TB=1000GB,jenis dan kapasitas penyimpanan
+StorageTotalGB,SSD_GB + HDD_GB + Flash_GB + Hybrid_GB,kapasitas total

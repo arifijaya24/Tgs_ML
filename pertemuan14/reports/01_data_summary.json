@@ -1,0 +1,25 @@
+{
+  "dataset": "https://www.kaggle.com/datasets/muhammetvarl/laptop-price",
+  "raw_rows": 1303,
+  "dataset_columns": 13,
+  "input_features": [
+    "Company",
+    "TypeName",
+    "Inches",
+    "ScreenResolution",
+    "Cpu",
+    "Ram",
+    "Memory",
+    "Gpu",
+    "OpSys",
+    "Weight"
+  ],
+  "target": "Price_euros",
+  "currency": "EUR",
+  "missing_values": 0,
+  "duplicate_specs_and_price": 29,
+  "clean_rows": 1274,
+  "price_min": 174.0,
+  "price_max": 6099.0,
+  "sha256": "e5cd3296b994d10e27ada65b4af529725b3e1bdd320e61ec7fb4fe6bfa4fc7c4"
+}

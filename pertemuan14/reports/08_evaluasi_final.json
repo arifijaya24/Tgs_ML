@@ -1,0 +1,47 @@
+{
+  "model_terpilih": "Random Forest",
+  "variant": "tuned",
+  "dataset": "https://www.kaggle.com/datasets/muhammetvarl/laptop-price",
+  "task": "regression",
+  "target": "Price_euros",
+  "currency": "EUR",
+  "project_version": "laptop-price-regression-v1",
+  "selection": "MAE grouped 5-fold CV train terkecil dari baseline dan tuning; tie-break RMSE, nama, variant",
+  "cv_mae": 182.0331015203542,
+  "cv_mae_std": 18.820668556597813,
+  "cv_rmse": 287.66608293717,
+  "cv_r2": 0.8301242246057337,
+  "mae_test": 188.3497731964754,
+  "rmse_test": 287.34075856633893,
+  "r2_test": 0.8233155645855149,
+  "dummy_mae_test": 518.9751574803149,
+  "n_train": 1020,
+  "n_test": 254,
+  "input_features": [
+    "Company",
+    "TypeName",
+    "Inches",
+    "ScreenResolution",
+    "Cpu",
+    "Ram",
+    "Memory",
+    "Gpu",
+    "OpSys",
+    "Weight"
+  ],
+  "n_features_after_encoding": 233,
+  "best_params": {
+    "regressor__model__max_depth": null,
+    "regressor__model__max_features": 0.8,
+    "regressor__model__min_samples_leaf": 1,
+    "regressor__model__n_estimators": 100
+  },
+  "data_sha256": "e5cd3296b994d10e27ada65b4af529725b3e1bdd320e61ec7fb4fe6bfa4fc7c4",
+  "versions": {
+    "python": "3.14.7",
+    "sklearn": "1.9.1",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "joblib": "1.6.0"
+  }
+}

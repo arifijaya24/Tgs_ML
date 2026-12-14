@@ -1,0 +1,38 @@
+[
+  {
+    "pertemuan": 8,
+    "notebook": "pertemuan8\\Bab08_SVM.ipynb",
+    "status": "OK",
+    "code_cells": 12,
+    "outputs": 17,
+    "embedded_png": 2,
+    "seconds": 12.71
+  },
+  {
+    "pertemuan": 9,
+    "notebook": "pertemuan9\\Bab09_Ensemble.ipynb",
+    "status": "OK",
+    "code_cells": 11,
+    "outputs": 21,
+    "embedded_png": 3,
+    "seconds": 8.19
+  },
+  {
+    "pertemuan": 10,
+    "notebook": "pertemuan10\\Bab10_Clustering.ipynb",
+    "status": "OK",
+    "code_cells": 16,
+    "outputs": 19,
+    "embedded_png": 4,
+    "seconds": 4.48
+  },
+  {
+    "pertemuan": 11,
+    "notebook": "pertemuan11\\Bab11_DimReduction.ipynb",
+    "status": "OK",
+    "code_cells": 14,
+    "outputs": 18,
+    "embedded_png": 4,
+    "seconds": 8.91
+  }
+]

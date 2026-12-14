@@ -1,0 +1,22 @@
+{
+  "pages": 12,
+  "slides": 12,
+  "halaman": {
+    "ABSTRAK": 2,
+    "DAFTAR ISI": 3,
+    "BAB I PENDAHULUAN": 4,
+    "BAB II DASAR TEORI": 5,
+    "BAB III METODE PENELITIAN": 6,
+    "BAB IV HASIL DAN PEMBAHASAN": 8,
+    "BAB V KESIMPULAN DAN SARAN": 11,
+    "DAFTAR PUSTAKA": 12
+  },
+  "checks": [
+    "arsip Word/PPT",
+    "identitas",
+    "angka hasil",
+    "12 slide",
+    "batas shape",
+    "3 grafik identik dari makalah ke PPT"
+  ]
+}

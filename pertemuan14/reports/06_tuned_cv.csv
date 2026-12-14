@@ -1,0 +1,4 @@
+model,mae_cv_mean,mae_cv_std,rmse_cv_mean,r2_cv_mean,best_params,n_candidates,search_seconds
+Random Forest,182.0331015203542,18.820668556597813,287.66608293717,0.8301242246057337,"{""regressor__model__max_depth"": null, ""regressor__model__max_features"": 0.8, ""regressor__model__min_samples_leaf"": 1, ""regressor__model__n_estimators"": 100}",8,50.766172400006326
+SVR,193.49264152365646,21.328749836300638,298.31287054351407,0.817035039727935,"{""regressor__model__C"": 10, ""regressor__model__epsilon"": 0.05, ""regressor__model__gamma"": ""scale""}",6,10.94970120000653
+Decision Tree,241.65761856474705,23.11033416852267,369.08926864892976,0.7192815853852643,"{""regressor__model__max_depth"": 8, ""regressor__model__min_samples_leaf"": 3}",6,5.003452400007518

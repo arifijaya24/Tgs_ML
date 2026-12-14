@@ -1,0 +1,20 @@
+[
+  {
+    "pertemuan": 6,
+    "notebook": "pertemuan6\\Latihan6MachineLearning.ipynb",
+    "status": "OK",
+    "code_cells": 9,
+    "outputs": 10,
+    "embedded_png": 1,
+    "seconds": 14.28
+  },
+  {
+    "pertemuan": 7,
+    "notebook": "pertemuan7\\Latihan7MachineLearning.ipynb",
+    "status": "OK",
+    "code_cells": 12,
+    "outputs": 18,
+    "embedded_png": 4,
+    "seconds": 6.81
+  }
+]
